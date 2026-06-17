@@ -5,10 +5,14 @@ This repository contains the code for the paper "TeraGram: A Structured Longitud
 If you use the dataset, please cite it as follows: 
 
 ```
-@misc{TeraGram,
-  title = {TeraGram: A Structured Longitudinal Dataset of the Telegram Messenger},
-  author = {Golovin, Anastasia and Mohr, Sebastian B. and Gottwald, Arne I. and Hvid, Ulrik and Trivedi, Srushhti and Neto, Joao P. and Schneider, Andreas C. and Priesemann, Viola},
-  note = {accepted to ICWSM 2026},
+@inproceedings{golovin2026teragram,
+  title={TeraGram: A Structured Longitudinal Dataset of the Telegram Messenger},
+  author={Golovin, Anastasia and Mohr, Sebastian B and Gottwald, Arne I and Hvid, Ulrik and Trivedi, Srushhti and Neto, Joao Pinheiro and Schneider, Andreas C and Priesemann, Viola},
+  booktitle={Proceedings of the International AAAI Conference on Web and Social Media},
+  volume={20},
+  number={1},
+  pages={2794--2816},
+  year={2026}
 }
 ```
 
