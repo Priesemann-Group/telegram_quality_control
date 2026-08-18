@@ -226,9 +226,8 @@ This dataset is a non-random sample of public content from the larger universe o
 
    Earlier versions of the dataset were used in several research projects:
 
-   1. Investigation of statistical properties of URL cascades (Master thesis by Roman Ventzke)
-   2. Fine-tuning LLMs (preprint: https://arxiv.org/abs/2509.06858)
-   3. Improving misinformation detection algorithms based on network topology (Kessler et al., in preparation).
+   - Investigation of statistical properties of URL cascades (Master thesis by Roman Ventzke)
+   - Improving misinformation detection algorithms based on network topology (Kessler et al., in preparation).
 
 1. **Is there a repository that links to any or all papers or systems that use the dataset?**
 
