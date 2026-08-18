@@ -20,7 +20,6 @@ class User(Base):
     # ---------------------------------------------------------------------------- #
     #                              Telegram identifier                             #
     # ---------------------------------------------------------------------------- #
-    telegram_id: Mapped[bigint] = mapped_column(unique=True, index=True)
     name: Mapped[Optional[str_512]]  # At time of crawling, this is the username
 
     # ---------------------------------------------------------------------------- #
